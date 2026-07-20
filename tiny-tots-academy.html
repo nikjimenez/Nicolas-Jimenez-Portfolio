@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Tots Academy — Nicolás Jiménez</title>
+<meta name="description" content="Brand identity for an early-education academy — a warm, playful and coherent visual system.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets_upload-1784230497927.jpeg">
+<meta name="theme-color" content="#242B59">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiny Tots Academy — Nicolás Jiménez">
+<meta property="og:description" content="Brand identity for an early-education academy — a warm, playful and coherent visual system.">
+<meta property="og:image" content="Tiny%20Tots-01-2b9fe307.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiny Tots Academy — Nicolás Jiménez">
+<meta name="twitter:description" content="Brand identity for an early-education academy — a warm, playful and coherent visual system.">
+<meta name="twitter:image" content="Tiny%20Tots-01-2b9fe307.jpg">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="styles.css">
+  <script src="ds-bundle.js"></script>
+  <script src="image-slot.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    :root {
+      --color-accent: #242B59;
+      --color-accent-400: oklch(0.56 0.11 273);
+      --color-accent-500: #242B59;
+      --color-accent-600: oklch(0.28 0.09 273);
+      --color-accent-700: oklch(0.24 0.08 273);
+      --ground: #000000;
+      --ink: var(--color-neutral-100);
+      --muted: color-mix(in srgb, var(--color-neutral-100) 62%, transparent);
+      --rule: var(--color-neutral-700);
+      --acc: var(--color-accent);
+      --acc-hi: var(--color-accent-400);
+    }
+    [data-theme="light"] {
+      --ground: var(--color-bg);
+      --ink: var(--color-text);
+      --muted: color-mix(in srgb, var(--color-text) 70%, transparent);
+      --rule: var(--color-divider);
+      --acc-hi: var(--color-accent-600);
+    }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-body); text-wrap: pretty; }
+    a { color: var(--ink); text-decoration: none; }
+    a:hover { color: var(--acc-hi); }
+    .grayscale { transition: filter 0.35s ease; }
+    .grayscale:hover { filter: none; }
+    [data-reveal] { opacity: 0; transform: translateY(16px); }
+    [data-reveal="in"] { opacity: 1; transform: none; transition: opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); transition-delay: var(--reveal-delay, 0ms); }
+    @media (prefers-reduced-motion: reduce) { [data-reveal] { opacity: 1; transform: none; transition: none; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  </style>
+</helmet>
+<div data-theme="{{ theme }}" style="background: var(--ground); color: var(--ink); min-height: 100vh;">
+
+  <nav style="position: sticky; top: 0; z-index: 50; background: #242B59; border-bottom: 2px solid var(--color-accent-600); display: flex; align-items: center; gap: 28px; padding: 14px clamp(20px, 5vw, 72px);">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px; letter-spacing: -0.01em; color: var(--color-neutral-100);">
+      <img src="assets_upload-1784230497927.jpeg" alt="NJ monogram" style="width: 30px; height: 30px; object-fit: cover; filter: grayscale(1) brightness(1.9) contrast(1.15);">
+      Nicolás Jiménez
+    </a>
+    <div style="display: flex; gap: 22px; margin-left: auto; font-size: 13.5px; letter-spacing: 0.04em; text-transform: uppercase;">
+      <a href="index.html#work" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navWork }}</a>
+      <a href="index.html#about" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navAbout }}</a>
+    </div>
+    <a href="mailto:njimenezescorcia@gmail.com" class="btn btn-ghost" style="text-decoration: none; color: var(--color-neutral-100); border-color: var(--color-neutral-100);">{{ t.emailMe }}</a>
+  </nav>
+
+  <header data-screen-label="Case hero" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 72px) clamp(40px, 5vw, 64px); animation: rise 0.6s ease both;">
+    <p style="margin: 0 0 20px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi); font-feature-settings: 'tnum' 1;">{{ t.kicker }}</p>
+    <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(48px, 9vw, 128px); line-height: 0.98; letter-spacing: -0.03em; margin: 0 0 0 -0.058em;">Tiny Tots<br>Academy</h1>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 20px clamp(24px, 4vw, 56px); margin-top: clamp(32px, 4vw, 48px); border-top: 2px solid var(--rule); padding-top: 24px;">
+      <div><p style="margin: 0 0 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">{{ t.metaRole }}</p><p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ t.metaRoleV }}</p></div>
+      <div><p style="margin: 0 0 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">{{ t.metaClient }}</p><p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">Tiny Tots Academy</p></div>
+      <div><p style="margin: 0 0 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">{{ t.metaDeliver }}</p><p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ t.metaDeliverV }}</p></div>
+      <div><p style="margin: 0 0 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);">{{ t.metaYear }}</p><p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px; font-feature-settings: 'tnum' 1;">2025</p></div>
+    </div>
+  </header>
+
+  <figure style="margin: 0;">
+    <img src="144635571_9d8e4140-fcb3-4567-bfc9-088532a1b749.png" alt="Tiny Tots Academy — website mockups" style="display: block; width: 100%; height: auto;">
+  </figure>
+
+  <section data-screen-label="Challenge" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px clamp(32px, 6vw, 96px);">
+    <div>
+      <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.challengeK }}</p>
+      <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 3.4vw, 44px); letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 0 -0.058em;">{{ t.challengeT }}</h2>
+    </div>
+    <p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: var(--muted); max-width: 56ch; align-self: end;">{{ t.challengeB }}</p>
+  </section>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);"><hr style="height: 2px; border: 0; margin: 0; background: var(--rule);"></div>
+
+  <section data-screen-label="Process" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+    <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.processK }}</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 clamp(24px, 4vw, 56px);">
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">01</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.proc1 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.proc1b }}</p>
+      </div>
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">02</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.proc2 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.proc2b }}</p>
+      </div>
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">03</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.proc3 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.proc3b }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Solution" style="background: var(--acc); color: var(--color-neutral-100);">
+    <div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+      <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: color-mix(in srgb, var(--color-neutral-100) 70%, transparent);">{{ t.solutionK }}</p>
+      <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(30px, 4.2vw, 56px); letter-spacing: -0.02em; line-height: 1.06; margin: 0 0 24px -0.058em; max-width: 22ch;">{{ t.solutionT }}</h2>
+      <p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: color-mix(in srgb, var(--color-neutral-100) 75%, transparent); max-width: 62ch;">{{ t.solutionB }}</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Gallery" style="max-width: 1400px; margin: 0 auto; padding: clamp(40px, 5vw, 64px) clamp(20px, 4vw, 48px); display: grid; gap: 0;">
+    <figure style="margin: 0;">
+      <img src="Tiny Tots-01-2b9fe307.jpg" alt="Board — brand cover" style="display: block; width: 100%; height: auto;">
+    </figure>
+    <figure style="margin: 0;">
+      <img src="Tiny Tots-02-6b47195d.jpg" alt="Board — visual identity" style="display: block; width: 100%; height: auto;">
+    </figure>
+    <figure style="margin: 0;">
+      <img src="Tiny Tots-03-31836165.jpg" alt="Board — web design and development" style="display: block; width: 100%; height: auto;">
+    </figure>
+    <figure style="margin: 0;">
+      <img src="Tiny Tots-04-397edff3.jpg" alt="Board — printed material design" style="display: block; width: 100%; height: auto;">
+    </figure>
+    <figure style="margin: 0;">
+      <img src="Tiny Tots-05-cf740a62.jpg" alt="Board — logo lockup" style="display: block; width: 100%; height: auto;">
+    </figure>
+  </section>
+
+  <section data-screen-label="Outcome" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px clamp(32px, 6vw, 96px);">
+      <div>
+        <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.outcomeK }}</p>
+        <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 3.4vw, 44px); letter-spacing: -0.02em; line-height: 1.08; margin: 0 0 0 -0.058em;">{{ t.outcomeT }}</h2>
+      </div>
+      <p style="margin: 0; font-size: 16.5px; line-height: 1.7; color: var(--muted); max-width: 56ch; align-self: end;">{{ t.outcomeB }}</p>
+    </div>
+    <figure style="margin: clamp(40px, 5vw, 64px) 0 0; border-top: 2px solid var(--rule); padding-top: clamp(32px, 4vw, 48px);">
+      <blockquote style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(24px, 2.8vw, 36px); line-height: 1.35; letter-spacing: -0.01em; max-width: 30ch; text-indent: -0.496em;">{{ t.quote }}</blockquote>
+      <figcaption style="margin: 20px 0 0; font-size: 14px; color: var(--muted); text-indent: -1.209em;">{{ t.quoteA }}</figcaption>
+    </figure>
+  </section>
+
+  <a href="nemea-builders.html" data-screen-label="Next project" style="display: block; border-top: 2px solid var(--rule);">
+    <div style="max-width: 1200px; margin: 0 auto; padding: clamp(40px, 5vw, 64px) clamp(20px, 5vw, 72px); display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+      <div>
+        <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.nextK }}</p>
+        <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.5vw, 60px); letter-spacing: -0.02em;">Nemea Builders</p>
+      </div>
+      <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 3vw, 40px);">→</span>
+    </div>
+  </a>
+
+  <button type="button" onClick="{{ toggleTheme }}" aria-label="Switch between dark and light mode" title="Switch theme" style="position: fixed; bottom: 24px; right: 24px; z-index: 60; width: 48px; height: 48px; display: grid; place-items: center; background: var(--acc); color: var(--color-neutral-100); border: 0; cursor: pointer; box-shadow: var(--shadow-md);" style-hover="background: var(--color-accent-400);">
+    <sc-if value="{{ isDark }}" hint-placeholder-val="{{ true }}">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+    </sc-if>
+    <sc-if value="{{ isLight }}" hint-placeholder-val="{{ false }}">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+    </sc-if>
+  </button>
+  <button type="button" onClick="{{ toggleLang }}" aria-label="Switch language / Cambiar idioma" title="EN / ES" style="position: fixed; bottom: 24px; right: 80px; z-index: 60; width: 48px; height: 48px; display: grid; place-items: center; background: var(--acc); color: var(--color-neutral-100); border: 0; cursor: pointer; box-shadow: var(--shadow-md); font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 14px; letter-spacing: 0.06em;" style-hover="background: var(--color-accent-400);">{{ langLabel }}</button>
+
+  <footer style="max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 72px); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted);">
+    <span>© 2026 Nicolás Jiménez</span>
+    <span>{{ t.footerRole }}</span>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dark&quot;,&quot;light&quot;],&quot;default&quot;:&quot;light&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Appearance&quot;}}">
+class Component extends DCLogic {
+  state = { themeOverride: null, lang: 'en' };
+  static STRINGS = {
+    en: {
+      navWork: 'Work', navAbout: 'About', emailMe: 'Email me',
+      kicker: 'Case study — Brand identity',
+      metaRole: 'Role', metaRoleV: 'Brand design',
+      metaClient: 'Client', metaDeliver: 'Deliverables', metaDeliverV: 'Identity, web, print',
+      metaYear: 'Year',
+      challengeK: 'Challenge', challengeT: 'A brand children trust and parents believe',
+      challengeB: 'An early-education academy needed an identity that feels warm and playful for children while communicating the professionalism and care that convinces parents — one system that works from classroom to campaign.',
+      processK: 'Process',
+      proc1: 'Discovery & concept', proc1b: 'Understanding the academy, its values, and how early-education brands earn the trust of families.',
+      proc2: 'Identity design', proc2b: 'A castle-of-blocks logo, a vibrant palette, and Poppins typography — soft colors and rounded shapes that evoke tenderness, trust, and professionalism.',
+      proc3: 'Web & print', proc3b: 'A responsive website with information architecture optimized for parents, plus brochures, flyers, and banners that keep the identity consistent in print.',
+      solutionK: 'Solution',
+      solutionT: 'Playful for kids, credible for parents',
+      solutionB: 'A complete brand identity that balances both audiences: a friendly mark and vibrant palette children respond to, held together by a disciplined system — consistent typography, clear layouts — that gives parents confidence in the institution.',
+      outcomeK: 'Outcome', outcomeT: 'A system the academy can grow with',
+      outcomeB: 'The identity gives Tiny Tots Academy a consistent, recognizable presence across every touchpoint — flexible enough for daily classroom use and strong enough to carry its communication as it grows.',
+      quote: '“An identity that speaks to children and convinces their parents.”',
+      quoteA: '— Project statement',
+      nextK: 'Next project',
+      footerRole: 'Graphic design · Branding · Web',
+    },
+    es: {
+      navWork: 'Trabajo', navAbout: 'Sobre mí', emailMe: 'Escríbeme',
+      kicker: 'Caso de estudio — Identidad de marca',
+      metaRole: 'Rol', metaRoleV: 'Diseño de marca',
+      metaClient: 'Cliente', metaDeliver: 'Entregables', metaDeliverV: 'Identidad, web, impresos',
+      metaYear: 'Año',
+      challengeK: 'Desafío', challengeT: 'Una marca que los niños quieren y los padres creen',
+      challengeB: 'Una academia de educación inicial necesitaba una identidad cálida y lúdica para los niños que a la vez comunicara la profesionalidad y el cuidado que convencen a los padres — un sistema que funcione del aula a la campaña.',
+      processK: 'Proceso',
+      proc1: 'Descubrimiento y concepto', proc1b: 'Entender la academia, sus valores y cómo las marcas de educación inicial se ganan la confianza de las familias.',
+      proc2: 'Diseño de identidad', proc2b: 'Un logo de castillo de bloques, una paleta vibrante y tipografía Poppins — colores suaves y formas redondeadas que evocan ternura, confianza y profesionalidad.',
+      proc3: 'Web e impresos', proc3b: 'Un sitio web responsivo con arquitectura de información pensada para los padres, más brochures, flyers y banners que mantienen la identidad consistente en impresos.',
+      solutionK: 'Solución',
+      solutionT: 'Lúdica para los niños, creíble para los padres',
+      solutionB: 'Una identidad de marca completa que equilibra ambas audiencias: un símbolo amable y una paleta vibrante que conecta con los niños, sostenidos por un sistema disciplinado — tipografía consistente, layouts claros — que da confianza a los padres en la institución.',
+      outcomeK: 'Resultado', outcomeT: 'Un sistema con el que la academia puede crecer',
+      outcomeB: 'La identidad le da a Tiny Tots Academy una presencia consistente y reconocible en cada punto de contacto — flexible para el uso diario en el aula y sólida para sostener su comunicación a medida que crece.',
+      quote: '“Una identidad que les habla a los niños y convence a sus padres.”',
+      quoteA: '— Declaración del proyecto',
+      nextK: 'Siguiente proyecto',
+      footerRole: 'Diseño gráfico · Branding · Web',
+    },
+  };
+  componentDidMount() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setTimeout(() => {
+      const els = Array.from(document.querySelectorAll('h1, h2, h3, p, blockquote, figcaption'))
+        .filter((el) => !el.closest('nav') && !el.closest('button'));
+      const groups = new Map();
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const parent = e.target.parentElement;
+          const seen = groups.get(parent) ?? 0;
+          groups.set(parent, seen + 1);
+          e.target.style.setProperty('--reveal-delay', Math.min(seen * 90, 360) + 'ms');
+          e.target.setAttribute('data-reveal', 'in');
+          io.unobserve(e.target);
+        }
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      els.forEach((el) => { el.setAttribute('data-reveal', ''); io.observe(el); });
+    }, 50);
+  }
+  renderVals() {
+    const theme = this.state.themeOverride ?? this.props.theme ?? 'light';
+    const lang = this.state.lang;
+    return {
+      theme,
+      isDark: theme === 'dark',
+      isLight: theme !== 'dark',
+      toggleTheme: () => this.setState({ themeOverride: theme === 'dark' ? 'light' : 'dark' }),
+      t: Component.STRINGS[lang],
+      langLabel: lang === 'en' ? 'ES' : 'EN',
+      toggleLang: () => this.setState({ lang: lang === 'en' ? 'es' : 'en' }),
+    };
+  }
+}
+</script>
+</body>
+</html>

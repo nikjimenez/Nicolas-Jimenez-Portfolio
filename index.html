@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolás Jiménez — Multidisciplinary Graphic Designer</title>
+<meta name="description" content="Branding, web design, UI, editorial, packaging and motion. Seven years turning complex ideas into clear, scalable visual systems built around business goals.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets_upload-1784230497927.jpeg">
+<meta name="theme-color" content="#242B59">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nicolás Jiménez — Multidisciplinary Graphic Designer">
+<meta property="og:description" content="Branding, web design, UI, editorial, packaging and motion. Seven years turning complex ideas into clear, scalable visual systems built around business goals.">
+<meta property="og:image" content="rouge-tarjeta.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nicolás Jiménez — Multidisciplinary Graphic Designer">
+<meta name="twitter:description" content="Branding, web design, UI, editorial, packaging and motion. Seven years turning complex ideas into clear, scalable visual systems built around business goals.">
+<meta name="twitter:image" content="rouge-tarjeta.jpg">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="styles.css">
+  <script src="ds-bundle.js"></script>
+  <script src="image-slot.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    :root {
+      --color-accent: #242B59;
+      --color-accent-400: oklch(0.56 0.11 273);
+      --color-accent-500: #242B59;
+      --color-accent-600: oklch(0.28 0.09 273);
+      --color-accent-700: oklch(0.24 0.08 273);
+      --ground: #000000;
+      --ink: var(--color-neutral-100);
+      --muted: color-mix(in srgb, var(--color-neutral-100) 62%, transparent);
+      --rule: var(--color-neutral-700);
+      --acc: var(--color-accent);
+      --acc-hi: var(--color-accent-400);
+    }
+    [data-theme="light"] {
+      --ground: var(--color-bg);
+      --ink: var(--color-text);
+      --muted: color-mix(in srgb, var(--color-text) 70%, transparent);
+      --rule: var(--color-divider);
+      --acc-hi: var(--color-accent-600);
+    }
+    body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--font-body); text-wrap: pretty; }
+    a { color: var(--ink); text-decoration: none; }
+    a:hover { color: var(--acc-hi); }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .grayscale { transition: filter 0.35s ease; }
+    [data-reveal] { opacity: 0; transform: translateY(16px); }
+    [data-reveal="in"] { opacity: 1; transform: none; transition: opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1), transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); transition-delay: var(--reveal-delay, 0ms); }
+    @media (prefers-reduced-motion: reduce) { [data-reveal] { opacity: 1; transform: none; transition: none; } }
+    a:hover .grayscale, a:focus-visible .grayscale { filter: none; }
+  </style>
+</helmet>
+<div data-theme="{{ theme }}" style="background: var(--ground); color: var(--ink); min-height: 100vh;">
+
+  <nav style="position: sticky; top: 0; z-index: 50; background: #242B59; border-bottom: 2px solid var(--color-accent-600); display: flex; align-items: center; gap: 28px; padding: 14px clamp(20px, 5vw, 72px);">
+    <a href="#top" style="display: flex; align-items: center; gap: 12px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px; letter-spacing: -0.01em; color: var(--color-neutral-100);">
+      <img src="assets_upload-1784230497927.jpeg" alt="NJ monogram" style="width: 30px; height: 30px; object-fit: cover; filter: grayscale(1) brightness(1.9) contrast(1.15);">
+      Nicolás Jiménez
+    </a>
+    <div style="display: flex; gap: 22px; margin-left: auto; font-size: 13.5px; letter-spacing: 0.04em; text-transform: uppercase;">
+      <a href="#work" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navWork }}</a>
+      <a href="#services" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navServices }}</a>
+      <a href="#process" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navProcess }}</a>
+      <a href="#about" style="color: var(--color-neutral-100);" style-hover="color: var(--color-neutral-300);">{{ t.navAbout }}</a>
+    </div>
+    <a href="mailto:njimenezescorcia@gmail.com" class="btn btn-ghost" style="text-decoration: none; color: var(--color-neutral-100); border-color: var(--color-neutral-100);">{{ t.emailMe }}</a>
+  </nav>
+
+  <header id="top" style="background-image: linear-gradient(to right, rgba(0,0,0,0.88), rgba(0,0,0,0.55)), url('rouge-tarjeta.jpg'); background-size: cover; background-position: center;">
+  <div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 120px) clamp(20px, 5vw, 72px) clamp(48px, 6vw, 84px); animation: rise 0.6s ease both; color: var(--color-neutral-100);">
+    <sc-if value="{{ available }}" hint-placeholder-val="{{ true }}">
+      <p style="display: inline-flex; align-items: center; gap: 10px; margin: 0 0 20px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-400); font-feature-settings: 'tnum' 1;">
+        <span style="width: 10px; height: 10px; background: var(--color-accent-400); display: inline-block;"></span>
+        {{ t.badge }}
+      </p>
+    </sc-if>
+    <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(64px, 11.5vw, 168px); line-height: 0.98; letter-spacing: -0.03em; margin: 0 0 0 -0.058em;">Nicolás<br>Jiménez</h1>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px clamp(32px, 6vw, 96px); margin-top: clamp(32px, 4vw, 56px); align-items: start;">
+      <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(22px, 2.4vw, 32px); line-height: 1.25; letter-spacing: -0.015em;">{{ t.tagline }}</p>
+      <div>
+        <p style="margin: 0 0 24px; font-size: 16px; line-height: 1.65; color: color-mix(in srgb, var(--color-neutral-100) 70%, transparent); max-width: 46ch;">{{ t.heroSub }}</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="mailto:njimenezescorcia@gmail.com" class="btn btn-primary" style="text-decoration: none;">{{ t.emailMe }}</a>
+          <a href="#work" class="btn btn-ghost" style="text-decoration: none; color: var(--color-neutral-100); border-color: var(--color-neutral-100);">{{ t.viewWork }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </header>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);"><hr style="height: 2px; border: 0; margin: 0; background: var(--rule);"></div>
+
+  <section id="work" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: clamp(32px, 4vw, 48px);">
+      <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.02em; margin: 0 0 0 -0.058em;">{{ t.featured }}</h2>
+      <p style="margin: 0; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-feature-settings: 'tnum' 1;">01 — 05</p>
+    </div>
+
+    <a href="saints-album-art.html" data-screen-label="Project: Saints Album Art" style="display: block; border-top: 2px solid var(--rule); padding: 28px 0 40px;">
+      <figure style="margin: 0 0 20px;">
+        <img src="Behance portada.jpg" alt="Saints — album artwork" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover;">
+      </figure>
+      <div style="display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 16px; align-items: baseline;">
+        <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">01</span>
+        <span>
+          <span style="display: block; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(24px, 2.6vw, 34px); letter-spacing: -0.015em;">Saints Album Art</span>
+          <span style="display: block; margin-top: 8px; font-size: 14px; color: var(--muted);">{{ t.saintsDesc }}</span>
+        </span>
+        <span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.saintsCat }}</span>
+      </div>
+    </a>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 clamp(24px, 4vw, 56px);">
+      <a href="tiny-tots-academy.html" data-screen-label="Project: Tiny Tots Academy" style="display: block; border-top: 2px solid var(--rule); padding: 28px 0 40px;">
+        <figure style="margin: 0 0 20px;">
+          <img src="Tiny Tots-01-2b9fe307.jpg" alt="Tiny Tots Academy — brand identity" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+        </figure>
+        <div style="display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: baseline;">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">02</span>
+          <span>
+            <span style="display: block; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.015em;">Tiny Tots Academy</span>
+            <span style="display: block; margin-top: 8px; font-size: 14px; color: var(--muted);">{{ t.tinyDesc }}</span>
+          </span>
+        </div>
+      </a>
+      <a href="nemea-builders.html" data-screen-label="Project: Nemea Builders" style="display: block; border-top: 2px solid var(--rule); padding: 28px 0 40px;">
+        <figure style="margin: 0 0 20px;">
+          <img src="Behance nemea-01.jpg" alt="Nemea Builders — brand identity" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+        </figure>
+        <div style="display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: baseline;">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">03</span>
+          <span>
+            <span style="display: block; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.015em;">Nemea Builders</span>
+            <span style="display: block; margin-top: 8px; font-size: 14px; color: var(--muted);">{{ t.nemeaDesc }}</span>
+          </span>
+        </div>
+      </a>
+      <a href="phorus-services.html" data-screen-label="Project: Phorus Services" style="display: block; border-top: 2px solid var(--rule); padding: 28px 0 40px;">
+        <figure style="margin: 0 0 20px;">
+          <img src="ChatGPT Image 26 sept 2025, 04_34_22 p.m_.png" alt="Phorus Services — brand signage" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+        </figure>
+        <div style="display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: baseline;">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">04</span>
+          <span>
+            <span style="display: block; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.015em;">Phorus Services</span>
+            <span style="display: block; margin-top: 8px; font-size: 14px; color: var(--muted);">{{ t.phorusDesc }}</span>
+          </span>
+        </div>
+      </a>
+      <a href="white-mage.html" data-screen-label="Project: White Mage" style="display: block; border-top: 2px solid var(--rule); padding: 28px 0 40px;">
+        <figure style="margin: 0 0 20px;">
+          <img src="White mage behance-bd5f7114.jpg" alt="White Mage — landing page" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;">
+        </figure>
+        <div style="display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: baseline;">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">05</span>
+          <span>
+            <span style="display: block; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.015em;">White Mage</span>
+            <span style="display: block; margin-top: 8px; font-size: 14px; color: var(--muted);">{{ t.whitemageDesc }}</span>
+          </span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);"><hr style="height: 2px; border: 0; margin: 0; background: var(--rule);"></div>
+
+  <section id="experience" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 32px clamp(32px, 6vw, 96px);">
+      <div>
+        <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.expKicker }}</p>
+        <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.02em; margin: 0 0 0 -0.058em; line-height: 1.05;">{{ t.expTitle }}</h2>
+      </div>
+      <div>
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rule);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 19px;">{{ t.exp1 }}</span>
+          <span style="font-size: 14px; color: var(--muted);">{{ t.exp1m }}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rule);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 19px;">{{ t.exp2 }}</span>
+          <span style="font-size: 14px; color: var(--muted);">{{ t.exp2m }}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rule);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 19px;">{{ t.exp3 }}</span>
+          <span style="font-size: 14px; color: var(--muted);">{{ t.exp3m }}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rule);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 19px;">{{ t.exp4 }}</span>
+          <span style="font-size: 14px; color: var(--muted);">{{ t.exp4m }}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 20px 0; border-top: 2px solid var(--rule); border-bottom: 2px solid var(--rule);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 19px;">{{ t.exp5 }}</span>
+          <span style="font-size: 14px; color: var(--muted);">{{ t.exp5m }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) clamp(48px, 6vw, 84px);">
+    <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.servKicker }}</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 0 clamp(24px, 4vw, 56px);">
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">01</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.s1 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.s1b }}</p>
+      </div>
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">02</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.s2 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.s2b }}</p>
+      </div>
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">03</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.s3 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.s3b }}</p>
+      </div>
+      <div style="border-top: 2px solid var(--rule); padding: 20px 0 32px;">
+        <p style="margin: 0 0 10px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">04</p>
+        <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: -0.01em; margin: 0 0 10px;">{{ t.s4 }}</h3>
+        <p style="margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted);">{{ t.s4b }}</p>
+      </div>
+    </div>
+  </section>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);"><hr style="height: 2px; border: 0; margin: 0; background: var(--rule);"></div>
+
+  <section id="process" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px);">
+    <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.procKicker }}</p>
+    <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4vw, 52px); letter-spacing: -0.02em; margin: 0 0 clamp(32px, 4vw, 48px) -0.058em;">{{ t.procTitle }}</h2>
+    <div style="display: grid; grid-template-columns: minmax(64px, 160px) minmax(0, 320px) minmax(0, 1fr); gap: 16px clamp(24px, 4vw, 72px); align-items: baseline; padding: 24px 0; border-top: 2px solid var(--rule);">
+      <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">01</p>
+      <h3 style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.01em;">{{ t.p1 }}</h3>
+      <p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--muted); max-width: 52ch;">{{ t.p1b }}</p>
+    </div>
+    <div style="display: grid; grid-template-columns: minmax(64px, 160px) minmax(0, 320px) minmax(0, 1fr); gap: 16px clamp(24px, 4vw, 72px); align-items: baseline; padding: 24px 0; border-top: 2px solid var(--rule);">
+      <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">02</p>
+      <h3 style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.01em;">{{ t.p2 }}</h3>
+      <p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--muted); max-width: 52ch;">{{ t.p2b }}</p>
+    </div>
+    <div style="display: grid; grid-template-columns: minmax(64px, 160px) minmax(0, 320px) minmax(0, 1fr); gap: 16px clamp(24px, 4vw, 72px); align-items: baseline; padding: 24px 0; border-top: 2px solid var(--rule);">
+      <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">03</p>
+      <h3 style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.01em;">{{ t.p3 }}</h3>
+      <p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--muted); max-width: 52ch;">{{ t.p3b }}</p>
+    </div>
+    <div style="display: grid; grid-template-columns: minmax(64px, 160px) minmax(0, 320px) minmax(0, 1fr); gap: 16px clamp(24px, 4vw, 72px); align-items: baseline; padding: 24px 0; border-top: 2px solid var(--rule); border-bottom: 2px solid var(--rule);">
+      <p style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 15px; font-feature-settings: 'tnum' 1;">04</p>
+      <h3 style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; letter-spacing: -0.01em;">{{ t.p4 }}</h3>
+      <p style="margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--muted); max-width: 52ch;">{{ t.p4b }}</p>
+    </div>
+  </section>
+
+  <section id="testimonials" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px) clamp(48px, 6vw, 84px);">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: clamp(32px, 5vw, 72px);">
+      <figure style="margin: 0;">
+        <blockquote style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(21px, 2.2vw, 27px); line-height: 1.4; letter-spacing: -0.01em; text-indent: -0.496em;">{{ t.q1 }}</blockquote>
+        <figcaption style="margin: 20px 0 0; font-size: 14px; color: var(--muted); text-indent: -1.209em;">{{ t.a1 }}</figcaption>
+      </figure>
+      <figure style="margin: 0;">
+        <blockquote style="margin: 0; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(21px, 2.2vw, 27px); line-height: 1.4; letter-spacing: -0.01em; text-indent: -0.496em;">{{ t.q2 }}</blockquote>
+        <figcaption style="margin: 20px 0 0; font-size: 14px; color: var(--muted); text-indent: -1.209em;">{{ t.a2 }}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);"><hr style="height: 2px; border: 0; margin: 0; background: var(--rule);"></div>
+
+  <section id="about" style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 40px clamp(32px, 6vw, 96px); align-items: start;">
+    <figure style="margin: 0;">
+      <img src="portrait-nicolas.jpg" alt="Portrait of Nicolás Jiménez" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;">
+    </figure>
+    <div>
+      <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-hi);">{{ t.aboutKicker }}</p>
+      <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 3.4vw, 44px); letter-spacing: -0.02em; margin: 0 0 24px -0.058em; line-height: 1.1;">{{ t.aboutTitle }}</h2>
+      <p style="margin: 0 0 18px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 56ch;">{{ t.aboutP1 }}</p>
+      <p style="margin: 0 0 18px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 56ch;">{{ t.aboutP2 }}</p>
+      <p style="margin: 0 0 28px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 56ch;">{{ t.aboutP3 }}</p>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag1 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag2 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag3 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag4 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag5 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag6 }}</span>
+        <span class="tag tag-outline" style="color: var(--ink); border-color: var(--rule);">{{ t.tag7 }}</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background: var(--acc); color: var(--color-bg);">
+    <div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) clamp(20px, 5vw, 72px);">
+      <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 5.5vw, 72px); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 0 -0.058em;">{{ t.contactTitle }}</h2>
+      <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px;">
+        <a href="mailto:njimenezescorcia@gmail.com" class="btn btn-ghost" style="text-decoration: none; color: var(--color-bg); border-color: var(--color-bg);">njimenezescorcia@gmail.com</a>
+        <a href="https://www.behance.net/nicolasjimenez3" target="_blank" rel="noopener" class="btn btn-ghost" style="text-decoration: none; color: var(--color-bg); border-color: var(--color-bg);">Behance ↗</a>
+        <a href="https://x.com/nico_graphic" target="_blank" rel="noopener" class="btn btn-ghost" style="text-decoration: none; color: var(--color-bg); border-color: var(--color-bg);">X ↗</a>
+        <a href="https://www.instagram.com/nicolas_graphicdesign/" target="_blank" rel="noopener" class="btn btn-ghost" style="text-decoration: none; color: var(--color-bg); border-color: var(--color-bg);">Instagram ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <button type="button" onClick="{{ toggleTheme }}" aria-label="Switch between dark and light mode" title="Switch theme" style="position: fixed; bottom: 24px; right: 24px; z-index: 60; width: 48px; height: 48px; display: grid; place-items: center; background: var(--acc); color: var(--color-neutral-100); border: 0; cursor: pointer; box-shadow: var(--shadow-md);" style-hover="background: var(--color-accent-400);">
+    <sc-if value="{{ isDark }}" hint-placeholder-val="{{ true }}">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+    </sc-if>
+    <sc-if value="{{ isLight }}" hint-placeholder-val="{{ false }}">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+    </sc-if>
+  </button>
+  <button type="button" onClick="{{ toggleLang }}" aria-label="Switch language / Cambiar idioma" title="EN / ES" style="position: fixed; bottom: 24px; right: 80px; z-index: 60; width: 48px; height: 48px; display: grid; place-items: center; background: var(--acc); color: var(--color-neutral-100); border: 0; cursor: pointer; box-shadow: var(--shadow-md); font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 14px; letter-spacing: 0.06em;" style-hover="background: var(--color-accent-400);">{{ langLabel }}</button>
+
+  <footer style="max-width: 1200px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 72px); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted);">
+    <span>© 2026 Nicolás Jiménez</span>
+    <span>{{ t.footerRole }}</span>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dark&quot;,&quot;light&quot;],&quot;default&quot;:&quot;light&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Appearance&quot;},&quot;available&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Hero&quot;}}">
+class Component extends DCLogic {
+  state = { themeOverride: null, lang: 'en' };
+  static STRINGS = {
+    en: {
+      badge: 'Available for work',
+      tagline: 'Multidisciplinary graphic designer — branding, web, UI, editorial, packaging, motion, creative direction.',
+      heroSub: 'Seven years turning complex ideas into visual systems that are clear, scalable, and built around business goals.',
+      emailMe: 'Email me', viewWork: 'View work',
+      navWork: 'Work', navServices: 'Services', navProcess: 'Process', navAbout: 'About',
+      featured: 'Featured projects',
+      saintsDesc: 'Art direction & cover design for a music release', saintsCat: 'Art direction →',
+      tinyDesc: 'Brand identity for an early-education academy',
+      nemeaDesc: 'Identity & website for a construction company',
+      phorusDesc: 'Brand identity & marketing assets',
+      whitemageDesc: 'Visual identity & editorial design',
+      expKicker: 'Experience', expTitle: '7+ years, across industries',
+      exp1: 'Startups & digital products', exp1m: 'Identity, UI, web',
+      exp2: 'Construction & real estate', exp2m: 'Branding, web design',
+      exp3: 'Education', exp3m: 'Identity, campaigns',
+      exp4: 'Wellness & lifestyle', exp4m: 'Packaging, editorial',
+      exp5: 'Music & culture', exp5m: 'Art direction, motion',
+      servKicker: 'Services',
+      s1: 'Branding & identity', s1b: 'Complete visual identities, from logo systems to full brand guidelines.',
+      s2: 'Web design & UI', s2b: 'Responsive websites and interfaces designed as coherent systems.',
+      s3: 'Editorial & packaging', s3b: 'Print-ready layouts and packaging built for shelf and screen alike.',
+      s4: 'Motion & creative direction', s4b: 'Motion graphics and direction that keep every asset on strategy.',
+      procKicker: 'Process', procTitle: 'Every project solves a problem',
+      p1: 'Discover', p1b: 'Understand the business, the audience, and the problem the design has to solve.',
+      p2: 'Define', p2b: 'Set the strategy: positioning, story, and the visual direction that carries both.',
+      p3: 'Design', p3b: 'Build the system — identity, layouts, screens — iterating with the client at every step.',
+      p4: 'Deliver', p4b: 'Ship production-ready files, guidelines, and everything needed to keep the system alive.',
+      q1: '“Nicolás gave us more than a logo — a complete system we still use in every piece we publish.”',
+      a1: '— Founder, education startup',
+      q2: '“Fast, strategic, and precise. The new brand and website changed how clients perceive us.”',
+      a2: '— Director, construction company',
+      aboutKicker: 'About', aboutTitle: 'Design that goes beyond aesthetics',
+      aboutP1: "I'm a multidisciplinary graphic designer with over seven years of experience creating visual identities, websites, digital products, and marketing assets that help brands communicate with clarity and confidence.",
+      aboutP2: 'My work sits at the intersection of branding, web design, UI, editorial design, and creative strategy — transforming complex ideas into systems that are aesthetically strong, functional, and aligned with business goals.',
+      aboutP3: 'Today I keep exploring new technologies, AI-assisted creative workflows, and modern web experiences that combine creativity, strategy, and innovation.',
+      tag1: 'Branding', tag2: 'Web design', tag3: 'UI', tag4: 'Editorial', tag5: 'Packaging', tag6: 'Motion', tag7: 'Creative direction',
+      contactTitle: "Let's build something clear.",
+      footerRole: 'Graphic design · Branding · Web',
+    },
+    es: {
+      badge: 'Disponible para proyectos',
+      tagline: 'Diseñador gráfico multidisciplinario — branding, web, UI, editorial, empaques, motion, dirección creativa.',
+      heroSub: 'Siete años convirtiendo ideas complejas en sistemas visuales claros, escalables y alineados con objetivos de negocio.',
+      emailMe: 'Escríbeme', viewWork: 'Ver trabajo',
+      navWork: 'Trabajo', navServices: 'Servicios', navProcess: 'Proceso', navAbout: 'Sobre mí',
+      featured: 'Proyectos destacados',
+      saintsDesc: 'Dirección de arte y diseño de portada para un lanzamiento musical', saintsCat: 'Dirección de arte →',
+      tinyDesc: 'Identidad de marca para una academia de educación inicial',
+      nemeaDesc: 'Identidad y sitio web para una constructora',
+      phorusDesc: 'Identidad de marca y piezas de marketing',
+      whitemageDesc: 'Identidad visual y diseño editorial',
+      expKicker: 'Experiencia', expTitle: 'Más de 7 años, en múltiples industrias',
+      exp1: 'Startups y productos digitales', exp1m: 'Identidad, UI, web',
+      exp2: 'Construcción y bienes raíces', exp2m: 'Branding, diseño web',
+      exp3: 'Educación', exp3m: 'Identidad, campañas',
+      exp4: 'Bienestar y estilo de vida', exp4m: 'Empaques, editorial',
+      exp5: 'Música y cultura', exp5m: 'Dirección de arte, motion',
+      servKicker: 'Servicios',
+      s1: 'Branding e identidad', s1b: 'Identidades visuales completas, desde sistemas de logotipo hasta manuales de marca.',
+      s2: 'Diseño web y UI', s2b: 'Sitios web e interfaces responsivas diseñadas como sistemas coherentes.',
+      s3: 'Editorial y empaques', s3b: 'Diagramación lista para imprenta y empaques pensados para el estante y la pantalla.',
+      s4: 'Motion y dirección creativa', s4b: 'Motion graphics y dirección que mantienen cada pieza alineada con la estrategia.',
+      procKicker: 'Proceso', procTitle: 'Cada proyecto resuelve un problema',
+      p1: 'Descubrir', p1b: 'Entender el negocio, la audiencia y el problema que el diseño debe resolver.',
+      p2: 'Definir', p2b: 'Definir la estrategia: posicionamiento, narrativa y la dirección visual que sostiene ambos.',
+      p3: 'Diseñar', p3b: 'Construir el sistema — identidad, layouts, pantallas — iterando con el cliente en cada paso.',
+      p4: 'Entregar', p4b: 'Entregar archivos finales, manuales y todo lo necesario para mantener vivo el sistema.',
+      q1: '“Nicolás nos dio más que un logo: un sistema completo que seguimos usando en cada pieza que publicamos.”',
+      a1: '— Fundador, startup educativa',
+      q2: '“Rápido, estratégico y preciso. La nueva marca y el sitio web cambiaron cómo nos perciben los clientes.”',
+      a2: '— Director, empresa constructora',
+      aboutKicker: 'Sobre mí', aboutTitle: 'Diseño que va más allá de la estética',
+      aboutP1: 'Soy un diseñador gráfico multidisciplinario con más de siete años de experiencia creando identidades visuales, sitios web, productos digitales y piezas de marketing que ayudan a las marcas a comunicar con claridad y confianza.',
+      aboutP2: 'Mi trabajo vive en la intersección del branding, el diseño web, la UI, el diseño editorial y la estrategia creativa — transformando ideas complejas en sistemas estéticamente sólidos, funcionales y alineados con los objetivos de negocio.',
+      aboutP3: 'Hoy sigo explorando nuevas tecnologías, flujos creativos asistidos por IA y experiencias web modernas que combinan creatividad, estrategia e innovación.',
+      tag1: 'Branding', tag2: 'Diseño web', tag3: 'UI', tag4: 'Editorial', tag5: 'Empaques', tag6: 'Motion', tag7: 'Dirección creativa',
+      contactTitle: 'Construyamos algo claro.',
+      footerRole: 'Diseño gráfico · Branding · Web',
+    },
+  };
+  componentDidMount() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    setTimeout(() => {
+      const els = Array.from(document.querySelectorAll('h1, h2, h3, p, blockquote, figcaption'))
+        .filter((el) => !el.closest('nav') && !el.closest('button'));
+      const groups = new Map();
+      const io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const parent = e.target.parentElement;
+          const seen = groups.get(parent) ?? 0;
+          groups.set(parent, seen + 1);
+          e.target.style.setProperty('--reveal-delay', Math.min(seen * 90, 360) + 'ms');
+          e.target.setAttribute('data-reveal', 'in');
+          io.unobserve(e.target);
+        }
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      els.forEach((el) => { el.setAttribute('data-reveal', ''); io.observe(el); });
+    }, 50);
+  }
+  renderVals() {
+    const theme = this.state.themeOverride ?? this.props.theme ?? 'light';
+    const lang = this.state.lang;
+    return {
+      theme,
+      isDark: theme === 'dark',
+      isLight: theme !== 'dark',
+      toggleTheme: () => this.setState({ themeOverride: theme === 'dark' ? 'light' : 'dark' }),
+      available: this.props.available ?? true,
+      t: Component.STRINGS[lang],
+      langLabel: lang === 'en' ? 'ES' : 'EN',
+      toggleLang: () => this.setState({ lang: lang === 'en' ? 'es' : 'en' }),
+    };
+  }
+}
+</script>
+</body>
+</html>
